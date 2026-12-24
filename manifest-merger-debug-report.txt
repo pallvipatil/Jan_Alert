@@ -1,0 +1,719 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:2:1-187:12
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:2:1-187:12
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:2:1-187:12
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:2:1-187:12
+MERGED from [com.google.android.material:material:1.14.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7ef816c24f7b43bd48859dddb41af5ba\transformed\material-1.14.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a8c85d5c696f873317370f3deda96e24\transformed\constraintlayout-2.2.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.8.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\9dae0298323da8fa2e6f94730d58f83b\transformed\appcompat-resources-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.8.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\c8331d48354f65e3dde7ba14c90d1b66\transformed\appcompat-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\5aa41ef6183042cce60cfe93b8147882\transformed\glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3132f4047421f40e4c282a6d4f09b6f8\transformed\play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\844005fb02808d8148783e27c867f921\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\fd60734a7b6aa87fcd1ee818c8014afa\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7488ca152c10573189099b955bd68406\transformed\media3-extractor-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\182a41844675a599dc411474ef82848e\transformed\media3-container-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\af4ea80477b50a2afe2c6ec23143d5f2\transformed\media3-datasource-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\522ba0c2fadfd9ede5bed1ded5ad78cf\transformed\media3-decoder-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a6caa5438149edd77d225f901d928dad\transformed\media3-database-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b95e86acd607146cace31631824a7825\transformed\media3-common-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\41c8a4bba67a5e113b486dc8e538189d\transformed\media3-ui-1.5.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\528340b812825cedfdd0ec8fcafbe092\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\2f2a82de540e12624e5cba3196d8c8c9\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\e0e52fb3b4fcc40077b9562e9e5a3f03\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\95b3278e10fce1de8c316a03c74b4e0c\transformed\activity-1.13.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d2f18fbe890e4cb6b24bec4e3983e8f3\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:2:1-27:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\257d72d03e5732492ac7771dd72f5b84\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d141f31f50dd7db37394df358fe5b105\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\36a4be43950c9e56040ef1d3f7e66516\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\e6b5f15fc177aed0f706fc096d4d1064\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a946d84872b6ff3dac6242efdf9d0820\transformed\customview-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a67b63d1c08adbbe6facc5df13146aea\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\480e6e16b2d5ed999d57227dab374cac\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\ad4113359bb6b78a5c6d900ba0895dd7\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\36e022486e81540c8325793d9d6c69fd\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\abdf0559dc42180e7f2973010526977b\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\980eff4a44473bede90893402e140e88\transformed\graphics-shapes-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\be1dc1cfb82cfdb2739f6a993d2f31bf\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\40235ff2e8b0c1c7b782996c3652008e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\8c6aacce6a281971e653fc704661ac9d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\42aed3ae3dcc7265848370df97bc83b0\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\52d29b81307a3fcfd8981d044cf90817\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\26d202507da021851160ecec6a3c4979\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3dc6c3a7effc546921f14843764f4572\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a6849911ebd8c6cb597bd6fdeb2f8891\transformed\core-ktx-1.18.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media:media:1.7.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\338023d625c8a41abaac4db4d5eb3d92\transformed\media-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\aeb229a85a84babf3baade0c02188524\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b2a09c27595e4aae0907897bb2f8e76e\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3a882c44067f357cf14c90163864699a\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\274f8aa0c81a61e8ffcad054ffada8be\transformed\gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\bbced9779cd36d7d8fc9c6ca7021f5c0\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d4d8c20935f3ec3d615cc1ad557cb21e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\46dec64d8a19a8002b13f90e392b720b\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\38db7415d5e4714830d6338bfb71227f\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\17f18db261ff4b30816201dec596dd1c\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\0ca39f44ec521af6bcbfe79de78b3144\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\09a60fed51a12b31f45ffbebae890c52\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\385f9fda200d76c7d436d36d3a290c1c\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:6:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\fd60734a7b6aa87fcd1ee818c8014afa\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\fd60734a7b6aa87fcd1ee818c8014afa\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b95e86acd607146cace31631824a7825\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b95e86acd607146cace31631824a7825\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:7:5-81
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:7:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:8:22-76
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:9:5-77
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:9:22-74
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:11:5-70
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:11:22-68
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:18:5-75
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:18:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:20:5-22:37
+	android:maxSdkVersion
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:22:9-35
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:21:9-64
+queries
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:25:5-33:15
+intent#action:name:android.speech.RecognitionService
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:26:9-28:18
+action#android.speech.RecognitionService
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:27:13-71
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:27:21-69
+intent#action:name:android.intent.action.TTS_SERVICE
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:30:9-32:18
+action#android.intent.action.TTS_SERVICE
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:31:13-71
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:31:21-69
+application
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:35:5-185:19
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:35:5-185:19
+MERGED from [com.google.android.material:material:1.14.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7ef816c24f7b43bd48859dddb41af5ba\transformed\material-1.14.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.14.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7ef816c24f7b43bd48859dddb41af5ba\transformed\material-1.14.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a8c85d5c696f873317370f3deda96e24\transformed\constraintlayout-2.2.2\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a8c85d5c696f873317370f3deda96e24\transformed\constraintlayout-2.2.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3132f4047421f40e4c282a6d4f09b6f8\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3132f4047421f40e4c282a6d4f09b6f8\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\844005fb02808d8148783e27c867f921\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\844005fb02808d8148783e27c867f921\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d4d8c20935f3ec3d615cc1ad557cb21e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d4d8c20935f3ec3d615cc1ad557cb21e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:43:9-35
+	android:label
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:40:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:38:9-54
+	android:roundIcon
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:42:9-54
+	tools:targetApi
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:46:9-29
+	android:icon
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:39:9-43
+	android:allowBackup
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:36:9-35
+	android:theme
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:44:9-46
+	android:networkSecurityConfig
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:41:9-69
+	android:dataExtractionRules
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:37:9-65
+	android:usesCleartextTraffic
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:45:9-44
+activity#com.example.janalert.activities.VoiceAssistantActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:47:9-49:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:48:13-62
+activity#com.example.janalert.activities.CrimeAlertsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:50:9-53:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:53:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:52:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:51:13-59
+activity#com.example.janalert.activities.CrimeAlertDetailsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:54:9-56:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:56:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:55:13-65
+activity#com.example.janalert.SplashActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:57:9-66:20
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:59:13-36
+	android:theme
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:60:13-57
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:58:13-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:61:13-65:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:62:17-69
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:62:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:64:17-77
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:64:27-74
+activity#com.example.janalert.LanguageActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:67:9-69:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:69:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:68:13-45
+activity#com.example.janalert.WelcomeActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:70:9-72:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:72:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:71:13-44
+activity#com.example.janalert.HomeActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:73:9-76:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:76:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:75:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:74:13-41
+activity#com.example.janalert.MainActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:77:9-79:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:79:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:78:13-41
+activity#com.example.janalert.LoginActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:80:9-83:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:83:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:82:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:81:13-42
+activity#com.example.janalert.RegisterActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:84:9-87:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:87:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:86:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:85:13-45
+activity#com.example.janalert.activities.AlertDetailsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:88:9-90:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:90:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:89:13-60
+activity#com.example.janalert.activities.PublicSafetyActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:91:9-93:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:93:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:92:13-60
+activity#com.example.janalert.activities.ArticleListActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:94:9-96:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:96:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:95:13-59
+activity#com.example.janalert.activities.SafetyArticleDetailsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:97:9-99:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:99:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:98:13-68
+activity#com.example.janalert.activities.SavedSafetyArticlesActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:100:9-102:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:102:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:101:13-67
+activity#com.example.janalert.activities.GovernmentInfoActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:103:9-105:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:105:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:104:13-62
+activity#com.example.janalert.activities.GovernmentInfoListActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:106:9-109:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:109:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:108:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:107:13-66
+activity#com.example.janalert.activities.GovernmentInfoDetailsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:110:9-113:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:113:13-37
+	android:configChanges
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:112:13-87
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:111:13-69
+activity#com.example.janalert.activities.ReportIncidentActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:114:9-117:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:117:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:116:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:115:13-62
+activity#com.example.janalert.activities.NearbyServicesActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:118:9-121:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:121:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:120:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:119:13-62
+activity#com.example.janalert.activities.NearbyServiceDetailsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:122:9-124:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:124:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:123:13-68
+activity#com.example.janalert.activities.MyReportsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:125:9-127:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:127:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:126:13-57
+activity#com.example.janalert.activities.NotificationsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:128:9-130:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:130:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:129:13-61
+activity#com.example.janalert.activities.EmergencyAlertsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:131:9-134:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:134:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:133:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:132:13-63
+activity#com.example.janalert.activities.EmergencyAlertListActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:135:9-138:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:138:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:137:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:136:13-66
+activity#com.example.janalert.activities.EmergencyAlertDetailsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:139:9-141:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:141:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:140:13-69
+activity#com.example.janalert.activities.EmergencyLocationActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:142:9-145:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:145:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:144:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:143:13-65
+activity#com.example.janalert.activities.EmergencyInstructionsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:146:9-148:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:148:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:147:13-69
+activity#com.example.janalert.activities.SavedEmergencyAlertsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:149:9-151:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:151:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:150:13-68
+activity#com.example.janalert.activities.ProfileActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:152:9-154:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:154:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:153:13-55
+activity#com.example.janalert.activities.EditProfileActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:155:9-158:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:158:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:157:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:156:13-59
+activity#com.example.janalert.activities.LanguageSettingsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:159:9-161:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:161:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:160:13-64
+activity#com.example.janalert.activities.NotificationSettingsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:162:9-164:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:164:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:163:13-68
+activity#com.example.janalert.activities.LocationSettingsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:165:9-168:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:168:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:167:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:166:13-64
+activity#com.example.janalert.activities.PrivacyPolicyActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:169:9-171:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:171:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:170:13-61
+activity#com.example.janalert.activities.TermsConditionsActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:172:9-174:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:174:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:173:13-63
+activity#com.example.janalert.activities.AboutJanAlertActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:175:9-177:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:177:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:176:13-61
+activity#com.example.janalert.activities.HelpSupportActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:178:9-181:58
+	android:windowSoftInputMode
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:181:13-55
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:180:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:179:13-59
+activity#com.example.janalert.activities.SupportHistoryActivity
+ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:182:9-184:40
+	android:exported
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:184:13-37
+	android:name
+		ADDED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml:183:13-62
+uses-sdk
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.14.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7ef816c24f7b43bd48859dddb41af5ba\transformed\material-1.14.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.14.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7ef816c24f7b43bd48859dddb41af5ba\transformed\material-1.14.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a8c85d5c696f873317370f3deda96e24\transformed\constraintlayout-2.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a8c85d5c696f873317370f3deda96e24\transformed\constraintlayout-2.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.8.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\9dae0298323da8fa2e6f94730d58f83b\transformed\appcompat-resources-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.8.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\9dae0298323da8fa2e6f94730d58f83b\transformed\appcompat-resources-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.8.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\c8331d48354f65e3dde7ba14c90d1b66\transformed\appcompat-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.8.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\c8331d48354f65e3dde7ba14c90d1b66\transformed\appcompat-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\5aa41ef6183042cce60cfe93b8147882\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\5aa41ef6183042cce60cfe93b8147882\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3132f4047421f40e4c282a6d4f09b6f8\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3132f4047421f40e4c282a6d4f09b6f8\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\844005fb02808d8148783e27c867f921\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\844005fb02808d8148783e27c867f921\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\fd60734a7b6aa87fcd1ee818c8014afa\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\fd60734a7b6aa87fcd1ee818c8014afa\transformed\media3-exoplayer-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7488ca152c10573189099b955bd68406\transformed\media3-extractor-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7488ca152c10573189099b955bd68406\transformed\media3-extractor-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\182a41844675a599dc411474ef82848e\transformed\media3-container-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\182a41844675a599dc411474ef82848e\transformed\media3-container-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\af4ea80477b50a2afe2c6ec23143d5f2\transformed\media3-datasource-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\af4ea80477b50a2afe2c6ec23143d5f2\transformed\media3-datasource-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\522ba0c2fadfd9ede5bed1ded5ad78cf\transformed\media3-decoder-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\522ba0c2fadfd9ede5bed1ded5ad78cf\transformed\media3-decoder-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a6caa5438149edd77d225f901d928dad\transformed\media3-database-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a6caa5438149edd77d225f901d928dad\transformed\media3-database-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b95e86acd607146cace31631824a7825\transformed\media3-common-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b95e86acd607146cace31631824a7825\transformed\media3-common-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\41c8a4bba67a5e113b486dc8e538189d\transformed\media3-ui-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\41c8a4bba67a5e113b486dc8e538189d\transformed\media3-ui-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\528340b812825cedfdd0ec8fcafbe092\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\528340b812825cedfdd0ec8fcafbe092\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\2f2a82de540e12624e5cba3196d8c8c9\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\2f2a82de540e12624e5cba3196d8c8c9\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\e0e52fb3b4fcc40077b9562e9e5a3f03\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\e0e52fb3b4fcc40077b9562e9e5a3f03\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\95b3278e10fce1de8c316a03c74b4e0c\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\95b3278e10fce1de8c316a03c74b4e0c\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d2f18fbe890e4cb6b24bec4e3983e8f3\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d2f18fbe890e4cb6b24bec4e3983e8f3\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:5:5-7:41
+MERGED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\257d72d03e5732492ac7771dd72f5b84\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\257d72d03e5732492ac7771dd72f5b84\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d141f31f50dd7db37394df358fe5b105\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d141f31f50dd7db37394df358fe5b105\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\36a4be43950c9e56040ef1d3f7e66516\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\36a4be43950c9e56040ef1d3f7e66516\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\e6b5f15fc177aed0f706fc096d4d1064\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\e6b5f15fc177aed0f706fc096d4d1064\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a946d84872b6ff3dac6242efdf9d0820\transformed\customview-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a946d84872b6ff3dac6242efdf9d0820\transformed\customview-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a67b63d1c08adbbe6facc5df13146aea\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a67b63d1c08adbbe6facc5df13146aea\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\480e6e16b2d5ed999d57227dab374cac\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\480e6e16b2d5ed999d57227dab374cac\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\ad4113359bb6b78a5c6d900ba0895dd7\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\ad4113359bb6b78a5c6d900ba0895dd7\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\36e022486e81540c8325793d9d6c69fd\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\36e022486e81540c8325793d9d6c69fd\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\abdf0559dc42180e7f2973010526977b\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\abdf0559dc42180e7f2973010526977b\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\980eff4a44473bede90893402e140e88\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\980eff4a44473bede90893402e140e88\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\be1dc1cfb82cfdb2739f6a993d2f31bf\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\be1dc1cfb82cfdb2739f6a993d2f31bf\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\40235ff2e8b0c1c7b782996c3652008e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\40235ff2e8b0c1c7b782996c3652008e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\8c6aacce6a281971e653fc704661ac9d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\8c6aacce6a281971e653fc704661ac9d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\42aed3ae3dcc7265848370df97bc83b0\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\42aed3ae3dcc7265848370df97bc83b0\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\52d29b81307a3fcfd8981d044cf90817\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\52d29b81307a3fcfd8981d044cf90817\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\26d202507da021851160ecec6a3c4979\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\26d202507da021851160ecec6a3c4979\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3dc6c3a7effc546921f14843764f4572\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3dc6c3a7effc546921f14843764f4572\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a6849911ebd8c6cb597bd6fdeb2f8891\transformed\core-ktx-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\a6849911ebd8c6cb597bd6fdeb2f8891\transformed\core-ktx-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\338023d625c8a41abaac4db4d5eb3d92\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\338023d625c8a41abaac4db4d5eb3d92\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\aeb229a85a84babf3baade0c02188524\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\aeb229a85a84babf3baade0c02188524\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b2a09c27595e4aae0907897bb2f8e76e\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\b2a09c27595e4aae0907897bb2f8e76e\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3a882c44067f357cf14c90163864699a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\3a882c44067f357cf14c90163864699a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\274f8aa0c81a61e8ffcad054ffada8be\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\274f8aa0c81a61e8ffcad054ffada8be\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\bbced9779cd36d7d8fc9c6ca7021f5c0\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\bbced9779cd36d7d8fc9c6ca7021f5c0\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d4d8c20935f3ec3d615cc1ad557cb21e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\d4d8c20935f3ec3d615cc1ad557cb21e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\46dec64d8a19a8002b13f90e392b720b\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\46dec64d8a19a8002b13f90e392b720b\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\38db7415d5e4714830d6338bfb71227f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\38db7415d5e4714830d6338bfb71227f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\17f18db261ff4b30816201dec596dd1c\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\17f18db261ff4b30816201dec596dd1c\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\0ca39f44ec521af6bcbfe79de78b3144\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\0ca39f44ec521af6bcbfe79de78b3144\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\09a60fed51a12b31f45ffbebae890c52\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\09a60fed51a12b31f45ffbebae890c52\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\385f9fda200d76c7d436d36d3a290c1c\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\385f9fda200d76c7d436d36d3a290c1c\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\VAISHNAVI\AndroidStudioProjects\JanAlert\app\src\main\AndroidManifest.xml
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\77ab04f9b95f3c32ce12f7afeea8bafa\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\01f2ef62d179f177b3f91c106bd8ea6e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+supports-screens
+ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:9:5-12:40
+	android:largeScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:11:9-36
+	android:normalScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:12:9-37
+	android:anyDensity
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:10:9-34
+uses-feature#android.hardware.location.network
+ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:14:5-16:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:16:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:15:9-57
+uses-feature#android.hardware.location.gps
+ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:17:5-19:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:19:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:18:9-53
+uses-feature#android.hardware.telephony
+ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:20:5-22:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:22:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:21:9-50
+uses-feature#android.hardware.wifi
+ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:23:5-25:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.20] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\7c93f0ae1e135687e9eda1f8f702e570\transformed\osmdroid-android-6.1.20\AndroidManifest.xml:24:9-45
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\cc36f6171a4a3869880248572be40601\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\43c38b951b4b8df375180e4196d1feeb\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\590a2c8e22e1350cd7183a53c851abec\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+permission#com.example.janalert.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.janalert.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\22a15b54e7fb8144bbb2e456550d989c\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\VAISHNAVI\.gradle\caches\8.11.1\transforms\821cdb2ac43c101d3473c1f3b1fce424\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
